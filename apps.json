@@ -1,0 +1,36 @@
+{
+  "name": "tracker Releases",
+  "identifier": "com.mccuong.tracker.source",
+  "subtitle": "Automated unsigned IPA builds for tracker",
+  "description": "Direct unsigned IPA feed for tracker (iOS 17+). Source code stays private.",
+  "iconURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/icon.png",
+  "sourceURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/apps.json",
+  "apps": [
+    {
+      "name": "tracker",
+      "bundleIdentifier": "com.mccuong.tracker.b26",
+      "developerName": "mccuong1710-png",
+      "subtitle": "Editorial dark-mode macro & nutrition tracker",
+      "localizedDescription": "Build #26: Dedicated Food Log tab (4-tab dock) and bundled Newsreader fonts (UIAppFonts fix).",
+      "iconURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/icon.png",
+      "tintColor": "#4CC382",
+      "version": "2.1.0",
+      "versionDate": "2026-12-28T22:30:38+07:00",
+      "versionDescription": "Build #26: Dedicated Food Log tab (4-tab dock) and bundled Newsreader fonts (UIAppFonts fix).",
+      "downloadURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/ipa/tracker-b26.unsigned.ipa",
+      "size": 1399649,
+      "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "26",
+          "date": "2026-12-28T22:30:38+07:00",
+          "localizedDescription": "Build #26: Dedicated Food Log tab (4-tab dock) and bundled Newsreader fonts (UIAppFonts fix).",
+          "downloadURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/ipa/tracker-b26.unsigned.ipa",
+          "size": 1399649,
+          "sha256": "ee9535b8e3ca9041660b7454aec4907d056ff7b54f30eedb56e644f571982f57",
+          "minOSVersion": "17.0"
+        }
+      ]
+    }
+  ]
+}
