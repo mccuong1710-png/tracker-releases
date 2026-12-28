@@ -8,18 +8,28 @@
   "apps": [
     {
       "name": "tracker",
-      "bundleIdentifier": "com.mccuong.tracker.b26",
+      "bundleIdentifier": "com.mccuong.tracker.b27",
       "developerName": "mccuong1710-png",
       "subtitle": "Editorial dark-mode macro & nutrition tracker",
-      "localizedDescription": "Build #26: Dedicated Food Log tab (4-tab dock) and bundled Newsreader fonts (UIAppFonts fix).",
+      "localizedDescription": "Build #27: Auto-publish unsigned IPA and GBox source to tracker-releases",
       "iconURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/icon.png",
       "tintColor": "#4CC382",
       "version": "2.1.0",
-      "versionDate": "2026-12-28T22:30:38+07:00",
-      "versionDescription": "Build #26: Dedicated Food Log tab (4-tab dock) and bundled Newsreader fonts (UIAppFonts fix).",
-      "downloadURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/ipa/tracker-b26.unsigned.ipa",
-      "size": 1399649,
+      "versionDate": "2026-12-28T22:42:42+07:00",
+      "versionDescription": "Build #27: Auto-publish unsigned IPA and GBox source to tracker-releases",
+      "downloadURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/ipa/tracker-b27.unsigned.ipa",
+      "size": 1399650,
       "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "27",
+          "date": "2026-12-28T22:42:42+07:00",
+          "localizedDescription": "Build #27: Auto-publish unsigned IPA and GBox source to tracker-releases",
+          "downloadURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/ipa/tracker-b27.unsigned.ipa",
+          "size": 1399650,
+          "sha256": "212be520e473d3349fff2582641db8c53d97f7e96982e8d7e0f6afce9ac15d30",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.1.0",
           "buildVersion": "26",

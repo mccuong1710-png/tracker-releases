@@ -5,7 +5,7 @@
   "sourceLinkTitle": "Releases",
   "sourceLinkUrl": "https://github.com/mccuong1710-png/tracker-releases",
   "sourceImage": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/icon.png",
-  "sourceUpdateTime": "2026-12-28T22:30:38+0700",
+  "sourceUpdateTime": "2026-12-28T22:42:42+0700",
   "sourceDescription": "Automated unsigned IPA source for tracker (iOS 17+). Source code stays private.",
   "appCategories": [
     "Health & Fitness"
@@ -14,13 +14,13 @@
     {
       "appType": "SELF_SIGN",
       "appCateIndex": 0,
-      "appUpdateTime": "2026-12-28T22:30:38+0700",
+      "appUpdateTime": "2026-12-28T22:42:42+0700",
       "versionDate": "2026-12-28",
       "appName": "tracker",
-      "appVersion": "2.1.0 (b26)",
+      "appVersion": "2.1.0 (b27)",
       "appImage": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/icon.png",
-      "appPackage": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/ipa/tracker-b26.unsigned.ipa",
-      "appDescription": "Build #26: Dedicated Food Log tab (4-tab dock) and bundled Newsreader fonts (UIAppFonts fix)."
+      "appPackage": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/ipa/tracker-b27.unsigned.ipa",
+      "appDescription": "Build #27: Auto-publish unsigned IPA and GBox source to tracker-releases"
     }
   ]
 }
