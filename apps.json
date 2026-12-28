@@ -8,18 +8,28 @@
   "apps": [
     {
       "name": "tracker",
-      "bundleIdentifier": "com.mccuong.tracker.b27",
+      "bundleIdentifier": "com.mccuong.tracker.v2",
       "developerName": "mccuong1710-png",
       "subtitle": "Editorial dark-mode macro & nutrition tracker",
-      "localizedDescription": "Build #27: Auto-publish unsigned IPA and GBox source to tracker-releases",
+      "localizedDescription": "Build #29: Switch CI runner to macos-15 and skip Homebrew auto-update",
       "iconURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/icon.png",
       "tintColor": "#4CC382",
       "version": "2.1.0",
-      "versionDate": "2026-12-28T22:42:42+07:00",
-      "versionDescription": "Build #27: Auto-publish unsigned IPA and GBox source to tracker-releases",
-      "downloadURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/ipa/tracker-b27.unsigned.ipa",
-      "size": 1399650,
+      "versionDate": "2026-12-28T23:20:11+07:00",
+      "versionDescription": "Build #29: Switch CI runner to macos-15 and skip Homebrew auto-update",
+      "downloadURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/ipa/tracker-b29.unsigned.ipa",
+      "size": 1427405,
       "versions": [
+        {
+          "version": "2.1.0",
+          "buildVersion": "29",
+          "date": "2026-12-28T23:20:11+07:00",
+          "localizedDescription": "Build #29: Switch CI runner to macos-15 and skip Homebrew auto-update",
+          "downloadURL": "https://raw.githubusercontent.com/mccuong1710-png/tracker-releases/main/ipa/tracker-b29.unsigned.ipa",
+          "size": 1427405,
+          "sha256": "52d534963f36dc54dac5546df88b29be7977a056a77e81462460fe13a26c0079",
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.1.0",
           "buildVersion": "27",
